@@ -1,2 +1,1 @@
-# Spectre-2
-spectre 2
+spectre:qrc6td0xc4jnvtalwfvs4h34pd95snq276ddrmgmynmv9aaehaqlvzw0tnm6v
